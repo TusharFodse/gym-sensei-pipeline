@@ -1,0 +1,90 @@
+{
+ "torso": {
+  "file": "torso.png",
+  "shoulder_near": [
+   96,
+   306
+  ],
+  "shoulder_far": [
+   126,
+   304
+  ],
+  "hip_near": [
+   112,
+   608
+  ],
+  "hip_far": [
+   128,
+   606
+  ],
+  "scale": 0.9
+ },
+ "upper_arm": {
+  "file": "upper_arm.png",
+  "top": [
+   70,
+   56
+  ],
+  "elbow": [
+   66,
+   224
+  ],
+  "scale": 0.95
+ },
+ "forearm": {
+  "file": "forearm.png",
+  "elbow": [
+   50,
+   48
+  ],
+  "scale": 0.92
+ },
+ "thigh": {
+  "file": "thigh.png",
+  "hip": [
+   90,
+   56
+  ],
+  "knee": [
+   84,
+   342
+  ],
+  "scale": 0.92
+ },
+ "shin": {
+  "file": "shin.png",
+  "knee": [
+   76,
+   56
+  ],
+  "ankle": [
+   72,
+   326
+  ],
+  "scale": 0.92
+ },
+ "shoe": {
+  "file": "shoe.png",
+  "ankle": [
+   70,
+   44
+  ],
+  "sole_y": 124,
+  "scale": 0.92
+ },
+ "gait": {
+  "frames": 40,
+  "stride": 350.0,
+  "lift": 46.0,
+  "bob_amp": 26.0,
+  "torso_lean": -2.5,
+  "arm_swing": 24.0,
+  "elbow_min": 0.0,
+  "elbow_max": 20.0,
+  "far_arm_shade": 0.72,
+  "far_leg_shade": 0.74,
+  "canvas_w": 1060,
+  "canvas_h": 1480,
+  "output_scale": 0.76
+ }
+}

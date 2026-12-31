@@ -1,0 +1,43 @@
+[project]
+name = "gym-sensei-pipeline"
+version = "0.1.0"
+description = "Topic or beat spec -> checked, reviewable 9:16 Gym Sensei reel."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "sqlalchemy>=2.0.30",
+  "alembic>=1.13",
+  "pydantic>=2.7",
+  "pydantic-settings>=2.3",
+  "httpx>=0.27",
+  "edge-tts>=7.0",
+  "numpy>=1.26",
+  "pillow>=10.4",
+  "typer>=0.12",
+  "rich>=13.7",
+]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=2.25"]
+postgres = ["psycopg[binary]>=3.2"]
+s3 = ["boto3>=1.34"]
+dev = ["pytest>=8.2", "pytest-timeout>=2.3", "ruff>=0.5"]
+
+[project.scripts]
+gym-sensei = "gym_sensei.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gym_sensei"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+timeout = 600
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"

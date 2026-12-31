@@ -1,0 +1,8 @@
+{
+  "name": "gym-sensei-pipeline",
+  "private": true,
+  "dependencies": {
+    "gsap": "3.12.5",
+    "puppeteer-core": "25.19.0"
+  }
+}

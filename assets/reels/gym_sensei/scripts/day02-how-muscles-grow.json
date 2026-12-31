@@ -1,0 +1,281 @@
+{
+ "title": "Day 2: How Muscles Grow",
+ "beats": [
+  {
+   "roman": "Ek workout ke baad sheesha dekha? Muscle abhi loading hai!",
+   "say": "एक workout के बाद शीशा देखा? Muscle अभी loading है!",
+   "scene": "mirror",
+   "actor": "shrug",
+   "text": "LOADING...",
+   "cue": "शीशा"
+  },
+  {
+   "roman": "Namaste, main Gym Sensie.",
+   "say": "नमस्ते, मैं Gym Sensie।",
+   "scene": "logo",
+   "actor": "hero"
+  },
+  {
+   "roman": "Day two: muscles kaise grow hote hain.",
+   "say": "Day दो: muscles कैसे grow होते हैं।",
+   "scene": "day",
+   "actor": "explain",
+   "day": 2,
+   "total": 25,
+   "cue": "Day",
+   "header": "25 DAY CHALLENGE",
+   "sub": "HOW MUSCLES GROW"
+  },
+  {
+   "roman": "Gym mein sirf growth ka signal milta hai.",
+   "say": "Gym में सिर्फ growth का signal मिलता है।",
+   "scene": "punch",
+   "actor": "explain",
+   "text": "WORKOUT = SIGNAL"
+  },
+  {
+   "roman": "Mushkil reps se muscles ko challenge milta hai.",
+   "say": "मुश्किल reps से muscles को challenge मिलता है।",
+   "scene": "checklist",
+   "actor": [
+    "squat_stand",
+    "squat_down"
+   ],
+   "title": "STEP 1",
+   "items": [
+    {
+     "text": "CHALLENGE",
+     "ok": true,
+     "cue": "challenge"
+    }
+   ]
+  },
+  {
+   "roman": "Phir body repair karke unhe thoda strong banati hai.",
+   "say": "फिर body repair करके उन्हें थोड़ा strong बनाती है।",
+   "scene": "checklist",
+   "actor": "explain",
+   "title": "STEP 2",
+   "items": [
+    {
+     "text": "REPAIR",
+     "ok": true,
+     "cue": "repair"
+    }
+   ]
+  },
+  {
+   "roman": "Matlab growth recovery mein hoti hai.",
+   "say": "मतलब growth recovery में होती है।",
+   "scene": "swap",
+   "actor": "point",
+   "from": "GYM FLOOR PAR",
+   "to": "RECOVERY",
+   "cue": "recovery"
+  },
+  {
+   "roman": "Recovery ke teen ingredients: protein, neend, aur rest day.",
+   "say": "Recovery के तीन ingredients: protein, नींद, और rest day।",
+   "scene": "words",
+   "actor": "explain",
+   "words": [
+    {
+     "text": "PROTEIN",
+     "cue": "protein"
+    },
+    {
+     "text": "NEEND",
+     "cue": "नींद"
+    },
+    {
+     "text": "REST DAY",
+     "cue": "rest"
+    }
+   ]
+  },
+  {
+   "roman": "Protein ke liye dal, paneer ya ande chalenge.",
+   "say": "Protein के लिए दाल, पनीर या अंडे चलेंगे।",
+   "scene": "checklist",
+   "actor": "thumbs_up",
+   "title": "PROTEIN FOODS",
+   "items": [
+    {
+     "text": "DAL",
+     "ok": true,
+     "cue": "दाल"
+    },
+    {
+     "text": "PANEER",
+     "ok": true,
+     "cue": "पनीर"
+    },
+    {
+     "text": "ANDE",
+     "ok": true,
+     "cue": "अंडे"
+    }
+   ]
+  },
+  {
+   "roman": "Raat ko reels nahi, neend choose karo.",
+   "say": "रात को reels नहीं, नींद choose करो।",
+   "scene": "versus",
+   "actor": "arms_crossed",
+   "left": {
+    "text": "REELS 2 AM",
+    "ok": false,
+    "cue": "reels",
+    "emoji": "📱"
+   },
+   "right": {
+    "text": "FULL SLEEP",
+    "ok": true,
+    "cue": "नींद",
+    "emoji": "😴"
+   }
+  },
+  {
+   "roman": "Aaj ka kaam: deewar ko push karo, wall push-ups!",
+   "say": "आज का काम: दीवार को push करो, wall push-ups!",
+   "scene": "wall",
+   "actor": [
+    "wall_up",
+    "wall_down"
+   ],
+   "text": "WALL PUSH-UPS",
+   "cue": "wall"
+  },
+  {
+   "roman": "Do sets, har set mein das reps.",
+   "say": "दो sets, हर set में दस reps।",
+   "scene": "exercise",
+   "actor": [
+    "wall_up",
+    "wall_down"
+   ],
+   "step": 1,
+   "steps": 2,
+   "value": "10",
+   "unit": "REPS",
+   "label": "PER SET"
+  },
+  {
+   "roman": "Beech mein ek minute rest, form saaf rakho.",
+   "say": "बीच में एक minute rest, form साफ़ रखो।",
+   "scene": "exercise",
+   "actor": "arms_crossed",
+   "step": 2,
+   "steps": 2,
+   "value": "1",
+   "unit": "MIN",
+   "label": "REST",
+   "timer": 60
+  },
+  {
+   "roman": "Sharp pain ya chakkar aaye, ruko.",
+   "say": "Sharp pain या चक्कर आए, रुको।",
+   "scene": "punch",
+   "actor": "stop",
+   "text": "STOP IF SHARP PAIN",
+   "emoji": "🛑"
+  },
+  {
+   "roman": "Kal aaram do, halki walk chalegi.",
+   "say": "कल आराम दो, हल्की walk चलेगी।",
+   "scene": "checklist",
+   "actor": [
+    "walk_a",
+    "walk_b"
+   ],
+   "title": "TOMORROW",
+   "items": [
+    {
+     "text": "LIGHT WALK",
+     "ok": true,
+     "cue": "walk"
+    }
+   ]
+  },
+  {
+   "roman": "Workout beej hai, recovery paani. Dono chahiye!",
+   "say": "Workout बीज है, recovery पानी। दोनों चाहिए!",
+   "scene": "punch",
+   "actor": "flex",
+   "text": "REST BUILDS MUSCLE",
+   "emoji": "💪"
+  },
+  {
+   "roman": "Do sets ho gaye? Comment mein DONE likho.",
+   "say": "दो sets हो गए? Comment में DONE लिखो।",
+   "scene": "comment",
+   "actor": "point",
+   "header": "DAY 2 DONE?",
+   "text": "DONE",
+   "cue": "DONE"
+  },
+  {
+   "roman": "Train smart, stay strong... aur leg day skip mat karna!",
+   "say": "Train smart, stay strong... और leg day skip मत करना!",
+   "scene": "outro",
+   "actor": "wave",
+   "text": "FOLLOW FOR DAY 3",
+   "sub": "GYM SENSIE",
+   "chip": "NEXT: WARM-UP"
+  }
+ ],
+ "new_poses": [],
+ "publish": {
+  "title": "How Do Muscles Grow? Simple Hinglish Guide for Beginners | Gym Sensie Day 2",
+  "short_title": "Muscles Kaise Grow Hote Hain?",
+  "thumbnail_text": "MUSCLE KAISE BANTA?",
+  "caption": "Day 2: Muscle gym mein nahi, recovery mein grow hota hai. Challenge + protein + neend + rest day = progress. Aaj 2 sets of 10 wall push-ups try karo, aur kal aaram do.",
+  "hashtags": [
+   "#GymSensie",
+   "#MuscleGrowth",
+   "#FitnessHinglish",
+   "#BeginnerWorkout",
+   "#25DayChallenge"
+  ],
+  "cta": "Wall push-ups ke do sets complete karke comment mein DONE likho."
+ },
+ "fact_check": [
+  {
+   "claim": "Training provides a stimulus (mechanical tension/challenge), and muscle adapts and grows during recovery between sessions.",
+   "basis": "Standard exercise physiology: resistance training stimulates muscle protein synthesis, and net gains accumulate over hours to days of recovery with adequate nutrition. Supported by ACSM position stands and hypertrophy reviews (e.g., Schoenfeld). The script says 'growth signal' rather than 'micro-tears' because muscle damage is not required for hypertrophy.",
+   "confidence": "high"
+  },
+  {
+   "claim": "Protein, sleep and rest days support recovery and muscle adaptation.",
+   "basis": "ACSM/ISSN position stands on protein and sports nutrition; sleep research linking short sleep to poorer recovery and performance. No guaranteed results are claimed.",
+   "confidence": "high"
+  },
+  {
+   "claim": "Dal, paneer and eggs are protein sources.",
+   "basis": "Food composition databases such as ICMR-NIN Indian Food Composition Tables list these as protein-containing foods. Quantities are not prescribed.",
+   "confidence": "high"
+  },
+  {
+   "claim": "Adults generally need about 7-9 hours of sleep.",
+   "basis": "AASM/Sleep Research Society consensus recommends at least 7 hours for adults, and 8-10 hours for teens. The video only says 'full sleep' on screen to avoid giving an incorrect number to teen viewers. Add a pinned note if needed.",
+   "confidence": "high"
+  },
+  {
+   "claim": "Two sets of ten wall push-ups with one minute rest is a suitable beginner task, with a light walk or rest the next day.",
+   "basis": "Wall push-ups are a standard low-load regression for the push-up. Beginner guidelines allow roughly 1-3 sets with 1-2 minutes rest, and the script advises stopping for sharp pain or dizziness. This is general guidance, not individualized advice.",
+   "confidence": "medium"
+  }
+ ],
+ "character": "gym_sensei",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+15%",
+ "pitch": "-6Hz",
+ "gap": 0.12,
+ "handle": "@GYM.SENSIE",
+ "topic": "How muscles grow",
+ "chip": "DAY 2 / 25",
+ "review": [
+  "Line 1: The hook suggests muscle growth or visible change right after a single workout, which is misleading. Muscle adaptation takes days to weeks of consistent training, and 'loading' is not a real physiological state. -> fix: Reword to something like: 'Workout ke baad aapke muscles recover karna shuru karte hain. Growth time leta hai!'",
+  "Line 14: The stop-warning covers sharp pain and dizziness but leaves out unusual breathlessness, which the safety rules require. -> fix: Say: 'Sharp pain, chakkar ya normal se zyada saans phoole, toh ruko.'"
+ ]
+}

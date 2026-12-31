@@ -1,0 +1,312 @@
+{
+ "title": "Day 1 / 25 — Gym Sensei Fitness Challenge",
+ "character": "gym_sensei",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+18%",
+ "pitch": "-2Hz",
+ "gap": 0.12,
+ "handle": "@GYM.SENSIE",
+ "beats": [
+  {
+   "say": "Gym membership ले ली? Shoes भी खरीद लिए?",
+   "scene": "checklist",
+   "items": [
+    {
+     "text": "MEMBERSHIP",
+     "ok": true,
+     "cue": "membership"
+    },
+    {
+     "text": "SHOES",
+     "ok": true,
+     "cue": "Shoes"
+    }
+   ],
+   "actor": "explain",
+   "title": "DAY 1 SE PEHLE",
+   "roman": "Gym membership le li? Shoes bhi khareed liye?"
+  },
+  {
+   "say": "बस gym जाना बाकी है?",
+   "scene": "checklist_fail",
+   "items": [
+    {
+     "text": "MEMBERSHIP",
+     "ok": true
+    },
+    {
+     "text": "SHOES",
+     "ok": true
+    },
+    {
+     "text": "GYM JAANA",
+     "ok": false,
+     "cue": "बाकी"
+    }
+   ],
+   "actor": "shrug",
+   "title": "DAY 1 SE PEHLE",
+   "roman": "Bas gym jaana baaki hai?"
+  },
+  {
+   "say": "वाह, मेरे champion!",
+   "scene": "punch",
+   "text": "WAH, CHAMPION!",
+   "emoji": "😂",
+   "pose": "crossed",
+   "actor": "laugh",
+   "roman": "Wah, mere champion!"
+  },
+  {
+   "say": "मैं हूँ तुम्हारा Gym Sensei,",
+   "scene": "logo",
+   "pose": "hero",
+   "roman": "Main hoon tumhara Gym Sensei,"
+  },
+  {
+   "say": "और welcome to Day 1 of our 25 Days Fitness Challenge!",
+   "scene": "day",
+   "day": 1,
+   "total": 25,
+   "cue": "Day",
+   "actor": "thumbs_up",
+   "roman": "aur welcome to Day 1 of our 25 Days Fitness Challenge!"
+  },
+  {
+   "say": "सबसे पहले, gym में ego घर पर छोड़कर आना।",
+   "scene": "cross",
+   "text": "EGO",
+   "sub": "GHAR PE CHHODO",
+   "cue": "ego",
+   "actor": "stop",
+   "roman": "Sabse pehle, gym mein ego ghar par chhodkar aana."
+  },
+  {
+   "say": "Dumbbell उठाना है, hospital का bill नहीं!",
+   "scene": "versus",
+   "left": {
+    "text": "DUMBBELL",
+    "icon": "dumbbell",
+    "ok": true,
+    "cue": "Dumbbell"
+   },
+   "right": {
+    "text": "HOSPITAL BILL",
+    "icon": "bill",
+    "ok": false,
+    "cue": "hospital"
+   },
+   "actor": "point",
+   "roman": "Dumbbell uthana hai, hospital ka bill nahi!"
+  },
+  {
+   "say": "आज heavy weights नहीं, basic movements सीखेंगे।",
+   "scene": "swap",
+   "from": "HEAVY WEIGHTS",
+   "to": "BASIC MOVES",
+   "cue": "basic",
+   "actor": "explain",
+   "roman": "Aaj heavy weights nahi, basic movements seekhenge."
+  },
+  {
+   "say": "पाँच minute warm-up,",
+   "scene": "exercise",
+   "step": 1,
+   "value": "5",
+   "unit": "MIN",
+   "label": "WARM-UP",
+   "poses": [
+    "idle",
+    "open_hand"
+   ],
+   "actor": [
+    "jack7_0",
+    "jack7_1",
+    "jack7_2",
+    "jack7_3",
+    "jack7_4",
+    "jack7_5",
+    "jack7_6"
+   ],
+   "roman": "5 minute warm-up,",
+   "glow": "shoulders",
+   "hold": 0.9
+  },
+  {
+   "say": "दस squats,",
+   "scene": "exercise",
+   "step": 2,
+   "value": "10",
+   "unit": "REPS",
+   "label": "SQUATS",
+   "poses": [
+    "squat_stand",
+    "squat_down"
+   ],
+   "glow": "legs",
+   "actor": [
+    "squat_0",
+    "squat_1",
+    "squat_2",
+    "squat_3"
+   ],
+   "roman": "10 squats,",
+   "hold": 0.9
+  },
+  {
+   "say": "पाँच push-ups,",
+   "scene": "exercise",
+   "step": 3,
+   "value": "5",
+   "unit": "REPS",
+   "label": "PUSH-UPS",
+   "poses": [
+    "pushup_up",
+    "pushup_down"
+   ],
+   "glow": "chest",
+   "actor": [
+    "pushup_0",
+    "pushup_1",
+    "pushup_2",
+    "pushup_3",
+    "pushup_4",
+    "pushup_5"
+   ],
+   "roman": "5 push-ups,",
+   "hold": 0.9
+  },
+  {
+   "say": "बीस seconds plank,",
+   "scene": "exercise",
+   "step": 4,
+   "value": "20",
+   "unit": "SEC",
+   "label": "PLANK",
+   "poses": [
+    "plank"
+   ],
+   "glow": "core",
+   "timer": 20,
+   "actor": "plank",
+   "roman": "20 seconds plank,",
+   "hold": 0.9
+  },
+  {
+   "say": "और पाँच minute walking।",
+   "scene": "exercise",
+   "step": 5,
+   "value": "5",
+   "unit": "MIN",
+   "label": "WALKING",
+   "poses": [
+    "side",
+    "front"
+   ],
+   "actor": [
+    "walk8_0",
+    "walk8_1",
+    "walk8_2",
+    "walk8_3",
+    "walk8_4",
+    "walk8_5",
+    "walk8_6",
+    "walk8_7"
+   ],
+   "roman": "aur 5 minute walking.",
+   "glow": "cardio",
+   "hold": 0.9
+  },
+  {
+   "say": "Push-up नहीं हो रहा? कोई बात नहीं!",
+   "scene": "punch",
+   "text": "PUSH-UP NAHI HO RAHA?",
+   "emoji": "🤷",
+   "pose": "thinking",
+   "actor": "shrug",
+   "roman": "Push-up nahi ho raha? Koi baat nahi!"
+  },
+  {
+   "say": "Wall push-ups से start करो।",
+   "scene": "wall",
+   "text": "WALL PUSH-UPS",
+   "cue": "Wall",
+   "actor": [
+    "wall_0",
+    "wall_1",
+    "wall_2",
+    "wall_3"
+   ],
+   "roman": "Wall push-ups se start karo.",
+   "glow": "chest",
+   "hold": 0.6
+  },
+  {
+   "say": "दीवार तुम्हें judge नहीं करेगी।",
+   "scene": "punch",
+   "text": "DEEWAR JUDGE NAHI KAREGI",
+   "emoji": "🧱",
+   "pose": "presenting",
+   "actor": "point",
+   "roman": "Deewar tumhe judge nahi karegi."
+  },
+  {
+   "say": "और हाँ, workout के बाद mirror में muscles check करना optional है!",
+   "scene": "mirror",
+   "text": "OPTIONAL",
+   "cue": "optional",
+   "actor": "flex",
+   "roman": "Aur haan, workout ke baad mirror mein muscles check karna optional hai!"
+  },
+  {
+   "say": "याद रखो, body Amazon Prime से deliver नहीं होती।",
+   "scene": "delivery",
+   "text": "BODY",
+   "sub": "1-DAY DELIVERY NAHI",
+   "cue": "deliver",
+   "actor": "arms_crossed",
+   "roman": "Yaad rakho, body Amazon Prime se deliver nahi hoti."
+  },
+  {
+   "say": "Time, training और discipline लगता है।",
+   "scene": "words",
+   "words": [
+    {
+     "text": "TIME",
+     "cue": "Time"
+    },
+    {
+     "text": "TRAINING",
+     "cue": "training"
+    },
+    {
+     "text": "DISCIPLINE",
+     "cue": "discipline"
+    }
+   ],
+   "roman": "Time, training aur discipline lagta hai."
+  },
+  {
+   "say": "आज का challenge complete करो और comment करो, Day 1 Done!",
+   "scene": "comment",
+   "text": "Day 1 Done ✅",
+   "cue": "comment",
+   "actor": "thumbs_up",
+   "roman": "Aaj ka challenge complete karo aur comment karo, Day 1 Done!"
+  },
+  {
+   "say": "मिलते हैं कल, champions!",
+   "scene": "outro",
+   "text": "MILTE HAIN KAL,",
+   "pose": "flex",
+   "actor": "wave",
+   "sub": "CHAMPIONS!",
+   "chip": "NEXT: DAY 2 →",
+   "roman": "Milte hain kal, champions!"
+  }
+ ],
+ "chip": "DAY 1 / 25",
+ "tts": "edge",
+ "narration": "assets/reels/gym_sensei/narration/day01_shyam.mp3",
+ "voice_credit": "Shyam - Strong and Authoritative (ElevenLabs)"
+}
